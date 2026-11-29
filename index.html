@@ -238,6 +238,44 @@
       42%      { transform: translate(-32px, -22px) scale(1.05); }
       72%      { transform: translate(22px, -30px) scale(0.97); }
     }
+    /* HighLevel Certified Admin sticker */
+    .hero-sticker {
+      position: absolute;
+      top: 12%;
+      right: max(24px, calc(50% - 600px));
+      z-index: 3;
+      display: block;
+      transform: rotate(12deg);
+      animation: sticker-in 0.7s var(--ease-out) 0.5s both, sticker-float 6s ease-in-out 1.2s infinite;
+      transition: transform 0.25s var(--ease-out);
+    }
+    .hero-sticker img {
+      display: block;
+      width: 140px;
+      height: auto;
+      border: none;
+      filter: drop-shadow(0 10px 18px rgba(0,0,0,0.45));
+    }
+    .hero-sticker:hover { animation-play-state: paused; transform: rotate(4deg) scale(1.06); }
+    @keyframes sticker-in {
+      from { opacity: 0; transform: rotate(30deg) scale(0.6); }
+      to   { opacity: 1; transform: rotate(12deg) scale(1); }
+    }
+    @keyframes sticker-float {
+      0%, 100% { transform: rotate(12deg) translateY(0); }
+      50%      { transform: rotate(10deg) translateY(-8px); }
+    }
+    @media (max-width: 900px) {
+      .hero-sticker { top: 16px; right: 16px; }
+      .hero-sticker img { width: 96px; }
+    }
+    @media (max-width: 520px) {
+      .hero-sticker { top: 10px; right: 10px; }
+      .hero-sticker img { width: 72px; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .hero-sticker { animation: none; }
+    }
     @keyframes fade-up {
       from { opacity: 0; transform: translateY(18px); }
       to   { opacity: 1; transform: translateY(0); }
@@ -854,8 +892,6 @@
     }
     footer a { color: rgba(255,255,255,0.3); text-decoration: none; }
     footer a:hover { color: var(--gray-400); }
-    footer .ghl-badge { display: inline-block; margin-bottom: 16px; }
-    footer .ghl-badge img { display: block; height: 96px; width: auto; border: none; }
 
     /* ─── MOBILE / RESPONSIVE ─── */
 
@@ -939,6 +975,7 @@
       <div class="hero-orb hero-orb--blue"></div>
       <div class="hero-iso-grid"></div>
     </div>
+    <a class="hero-sticker" href="https://directory.gohighlevel.com/australia/perth/certified-admins/fabian-dvaz?from=badge" title="Find me on HighLevel Directory" target="_blank" rel="noopener noreferrer"><img src="https://directory.gohighlevel.com/objects/uploads/284cf43c-3358-4259-8aee-6e43855333a6" alt="HighLevel Certified Admin" /></a>
     <div class="hero">
       <div class="eyebrow">Aussie-based GoHighLevel agency</div>
       <h1>Never explain your business to <span class="grad-text">another freelancer again.</span></h1>
@@ -1284,7 +1321,6 @@
 
   <!-- FOOTER -->
   <footer>
-    <a class="ghl-badge" href="https://directory.gohighlevel.com/australia/perth/certified-admins/fabian-dvaz?from=badge" title="Find me on HighLevel Directory" target="_blank" rel="noopener noreferrer"><img src="https://directory.gohighlevel.com/objects/uploads/284cf43c-3358-4259-8aee-6e43855333a6" alt="HighLevel Certified Admin" loading="lazy" /></a>
     <p>© 2026 DMHQ &nbsp;·&nbsp; <a href="https://dmhq.ai">dmhq.ai</a></p>
   </footer>
 
