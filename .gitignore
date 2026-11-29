@@ -1,0 +1,6 @@
+# macOS
+.DS_Store
+
+# Large source videos (testimonial is served from the GHL media library)
+videos/Studio Servan Testimonial.MP4
+videos/studio-servan-testimonial.mp4
